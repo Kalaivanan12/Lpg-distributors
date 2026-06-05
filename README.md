@@ -59,10 +59,3 @@ Compile and bundle the project assets for deployment:
 npm run build
 ```
 This generates a production-ready `dist` folder.
-
----
-
-## Configuration & Customization
-
-- **Colors & Typography:** You can modify the primary theme variables, HSL color tokens, and font families in the `:root` block of [index.css](file:///c:/Users/Kalai%20Karthi/OneDrive/Desktop/Program/Task/src/index.css).
-- **Segment Data:** Add, remove, or modify sector details in the `segmentList` array inside [Segments.jsx](file:///c:/Users/Kalai%20Karthi/OneDrive/Desktop/Program/Task/src/components/Segments.jsx).
