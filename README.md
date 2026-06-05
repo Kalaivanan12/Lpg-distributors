@@ -1,4 +1,4 @@
-# Energy Company Website
+# LPG distributors Company Website
 
 A modern responsive website built using React and Vite.
 
