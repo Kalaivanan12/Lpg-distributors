@@ -4,27 +4,6 @@ A premium, modern, responsive web application for smart LPG and energy distribut
 
 ---
 
-## Features
-
-- **Dynamic Video Hero Background:** High-quality background video loop (bannen1.mp4) with smooth blend modes and tech-styled typography overlay.
-- **Interactive Segments Panel:** A 3x3 interactive dashboard showcases energy business sectors:
-  - *Refining, Pipelines, Research & Development, Marketing, Petrochemicals, Natural Gas, E&P, Explosives, and Cryogenics.*
-  - Custom UI highlights active sectors with dynamic content and animations.
-- **Smart Capabilities Grid:** Highlights key tech capabilities including AI-powered demand forecasting, auto-refill schedules, and route optimization.
-- **Responsive Layout:** Optimized for all screen sizes, including smooth layouts for mobile, tablets, and wide monitors.
-- **Glassmorphic Theme:** Integrates HSL green-based color tokens, subtle gradient cards, hover micro-interactions, and a premium dark/light blended aesthetic.
-
----
-
-## Tech Stack
-
-- **Framework:** [React 19](https://react.dev/)
-- **Build Tool:** [Vite 8](https://vite.dev/)
-- **Styling:** Vanilla CSS (CSS Variables, Grid, Flexbox, Keyframe Animations)
-- **Icons:** [Lucide React](https://lucide.dev/)
-
----
-
 ## Project Structure
 
 ```text
